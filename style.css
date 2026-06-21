@@ -1,0 +1,165 @@
+/* 1. USTAWIENIA GLOBALNE (Połączone i uporządkowane) */
+body {
+    background-color: #121214; /* Głęboka, nowoczesna czerń/grafit */
+    color: #f1f5f9;            /* Jasny, elegancki tekst */
+    font-family: 'Arial', sans-serif;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+main {
+    width: 100%;
+    max-width: 900px; /* Strona nie rozjedzie się na bardzo dużych monitorach */
+    padding: 30px 20px;
+    box-sizing: border-box;
+}
+
+/* 2. NAGŁÓWEK (Koniec z białym pasem) */
+header {
+    width: 100%;
+    background: #1a1a1e; /* Ciemniejszy odcień szarości dla odcięcia od tła */
+    padding: 40px 20px;
+    box-sizing: border-box;
+    border-bottom: 2px solid #ff3e3e; /* Czerwony akcent, który daje charakteru */
+}
+
+h1 {
+    font-size: 48px;
+    text-transform: uppercase; 
+    letter-spacing: 4px; 
+    margin: 0 0 10px 0;
+    color: #ffffff; /* Biały napis na ciemnym tle */
+}
+
+header p {
+    color: #94a3b8; /* Delikatnie gasimy kolor podtytułu */
+    margin: 0;
+}
+
+/* 3. LINKI I LISTA USŁUG */
+a {
+    color: #ff3e3e; /* Linki w kolorze akcentu – od razu widać, że można kliknąć */
+    text-decoration: none;
+    transition: 0.2s;
+}
+
+a:hover {
+    color: #ffffff;
+    text-decoration: underline;
+}
+
+/* Styl dla elementów listy usług, żeby nie były zwykłym tekstem */
+ul {
+    list-style: none;
+    padding: 0;
+}
+
+ul li {
+    background: #1a1a1e;
+    margin: 10px 0;
+    padding: 15px;
+    border-radius: 6px;
+    border-left: 3px solid #ff3e3e; /* Stylowa kreska zamiast kropki */
+    text-align: left; /* Tekst usługi lepiej czyta się od lewej */
+}
+
+ul li a {
+    color: #ffffff;
+}
+
+/* 4. PRACACY (Karty zespołu) */
+.pracownicy {
+    width: 100%;
+    margin-top: 40px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.pracownik {
+    width: 100%;
+    max-width: 500px;
+    padding: 20px;
+    background: #1a1a1e; /* Zmiana z jasnego szarego na ciemny, dopasowany do całości */
+    border: 1px solid #2d2d34;
+    border-radius: 10px;
+    margin: 15px 0;
+    box-sizing: border-box;
+}
+
+/* Odsuwanie w lewo/prawo na większych ekranach */
+@media (min-width: 768px) {
+    .lewy { margin-right: auto; text-align: left; }
+    .prawy { margin-left: auto; text-align: right; }
+}
+
+/* 5. PRZYCISKI (Zmieniony kontrast na "Premium") */
+.btn {
+    display: inline-block;
+    padding: 12px 25px;
+    background: #ff3e3e; /* Przycisk jest czerwony, rzuca się w oczy */
+    color: white;
+    text-decoration: none;
+    border-radius: 8px;
+    margin: 10px;
+    font-weight: bold;
+    transition: 0.3s;
+    box-shadow: 0 4px 10px rgba(255, 62, 62, 0.2);
+}
+
+.btn:hover {
+    background: #ffffff;
+    color: #000000; /* Po najechaniu tekst robi się czarny */
+    transform: scale(1.05);
+}
+
+/* 6. STOPKA */
+footer {
+    width: 100%;
+    text-align: center;
+    padding: 20px;
+    background: #1a1a1e;
+    color: #64748b;
+    margin-top: 40px;
+    box-sizing: border-box;
+}.kontakt-info .pracownik {
+    margin: 20px auto !important; /* !important anuluje wcześniejsze przesunięcie w lewo */
+    text-align: center !important; /* Środkuje tekst wewnątrz ramki */
+    max-width: 600px; /* Nieco poszerzamy ramkę, żeby pasowała do większego tekstu */
+    padding: 30px; /* Więcej przestrzeni wewnątrz ramki */
+}
+
+/* Powiększenie nagłówka z imieniem */
+.kontakt-info .pracownik h3 {
+    font-size: 2rem; /* Znacznie większe imię */
+    color: #ff3e3e; /* Nadajemy mu nasz firmowy, czerwony kolor */
+    margin-bottom: 20px;
+}
+
+/* Powiększenie samych danych: telefonu i maila */
+.kontakt-info .pracownik p {
+    font-size: 1.5rem !important; /* Powiększona czcionka dla ikonek i tekstu */
+    margin: 15px 0;
+    letter-spacing: 1px;
+}.kontakt-formularz textarea {
+    min-height: 200px; /* To zwiększy wysokość okna na wiadomość */
+    font-size: 1.1rem; /* Tekst wpisywany przez klienta będzie kapkę większy */
+    resize: vertical;  /* Pozwoli klientowi myszką rozciągać okno tylko w dół, żeby nie popsuł wyglądu strony na boki */
+}
+.kontakt-formularz input, 
+.kontakt-formularz textarea {
+    width: 100%;
+    padding: 18px;             /* Większy margines w środku = większe, masywniejsze pola */
+    background-color: #222227; 
+    border: 1px solid #2d2d34;
+    border-radius: 8px;
+    color: #ffffff;
+    font-family: Arial, sans-serif;
+    font-size: 1.1rem;         /* Większa czcionka wpisywanego tekstu i placeholderów */
+    transition: border-color 0.3s, box-shadow 0.3s;
+    box-sizing: border-box;
+}
